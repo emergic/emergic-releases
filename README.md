@@ -52,4 +52,4 @@ Emergic was called Otium until version 0.2.0; releases before 0.2.0 keep their O
 
 ## License
 
-Emergic is Apache-2.0. The desktop app is built on [Jan](https://github.com/janhq/jan) (Apache-2.0, Menlo Research) and bundles [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT). Models the app downloads, including Koyal Hindi (CC-BY-4.0, Adalat AI) and EmbeddingGemma (Gemma Terms of Use), are listed with their licences in the app's third-party notices.
+Emergic is Copyright 2026 Chirag Patnaik and licensed under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)). The desktop app is built on [Jan](https://github.com/janhq/jan) (Apache-2.0, Menlo Research) and bundles [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT). Models the app downloads, including Koyal Hindi (CC-BY-4.0, Adalat AI) and EmbeddingGemma (Gemma Terms of Use), are listed with their licences in the app's third-party notices.
