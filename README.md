@@ -10,7 +10,7 @@ brew install --cask emergic/tap/emergic
 
 Or download `Emergic.dmg` from the [latest release](../../releases/latest), open it and drag `Emergic.app` onto the Applications folder beside it. Apple Silicon, macOS 13 or later. `Emergic-macos.zip` holds the same app, for Homebrew and older links: unzip it and move `Emergic.app` to Applications.
 
-Emergic is signed but not yet Apple-notarised. If macOS blocks it, open it once with right-click → Open. When Emergic asks to find devices on your local network, allow it: machines in an office reach each other over the local network.
+Emergic is signed with a Developer ID and notarised by Apple (from 0.4.6), so macOS opens it after one "downloaded from the internet" prompt. When Emergic asks to find devices on your local network, allow it: machines in an office reach each other over the local network.
 
 ## Install on Windows
 
